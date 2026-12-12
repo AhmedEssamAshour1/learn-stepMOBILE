@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StepLearn</string>
+    <string name="app_subtitle">خطوة للتعلم — تعلّم البرمجة بالتجربة</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_tracks">المسارات</string>
+    <string name="nav_workbench">المعمل</string>
+    <string name="nav_profile">ملفي</string>
+    <string name="hero_eyebrow">تعلّم عملي خطوة بخطوة</string>
+    <string name="hero_title">ابنِ مهاراتك البرمجية بالممارسة الحية</string>
+    <string name="hero_description">أكثر من 600 درس عربي تفاعلي في HTML وCSS وJavaScript وAngular 22 وC# وقواعد البيانات SQL مع محرر كود ومعاينة فورية.</string>
+    <string name="cta_continue">واصل التعلّم</string>
+    <string name="cta_start">ابدأ أول درس</string>
+    <string name="cta_browse_tracks">استعرض المسارات</string>
+    <string name="action_run_verify">شغّل وافحص</string>
+    <string name="action_hint">تلميح ذكي</string>
+    <string name="action_solution">اعرض الحل</string>
+    <string name="action_reset">إعادة ضبط</string>
+    <string name="action_next_step">الخطوة التالية</string>
+    <string name="action_next_lesson">الدرس التالي</string>
+    <string name="action_prev_lesson">الدرس السابق</string>
+    <string name="action_toggle_layout">تبديل التخطيط</string>
+    <string name="action_back">رجوع</string>
+    <string name="cd_app_logo">شعار تطبيق StepLearn</string>
+    <string name="cd_toggle_layout">تبديل عرض المحرر والمعاينة</string>
+    <string name="cd_search">بحث في الدروس</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_completed">مكتمل</string>
+    <string name="cd_next">التالي</string>
+    <string name="cd_previous">السابق</string>
+    <string name="cd_hint">طلب تلميح</string>
+    <string name="cd_reset">إعادة تعيين الكود</string>
+    <string name="cd_run">تشغيل وفحص الكود</string>
+    <string name="widget_description">خطوة للتعلم: تابع سلسلة أيامك ونجومك وافتح خطوتك البرمجية التالية بنقرة واحدة.</string>
+    <string name="share_project_chooser">مشاركة مشروع الكود</string>
+    <string name="share_achievement_chooser">مشاركة بطاقة الإنجاز</string>
+    <string name="focus_channel_name">جلسة التركيز والأصوات الهادئة</string>
+</resources>

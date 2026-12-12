@@ -1,0 +1,8 @@
+{
+  "name": "StepLearn",
+  "description": "منصة تعلّم البرمجة بالتجربة — دروس تفاعلية خطوة بخطوة في HTML وCSS وJavaScript وAngular 22 وC# وقواعد البيانات SQL مع محرر كود ومعاينة حية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
